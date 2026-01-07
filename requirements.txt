@@ -1,0 +1,4 @@
+paddleocr
+pymupdf
+opencv-python
+numpy

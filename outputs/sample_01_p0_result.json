@@ -1,0 +1,33 @@
+{
+  "heading": "1.",
+  "heading_num": 1,
+  "title": "THÔNG TIN VÀ DỮ LIỆU",
+  "expected_initials": [
+    "T",
+    "T",
+    "V",
+    "D",
+    "L"
+  ],
+  "observed_initials": [
+    "T",
+    "T",
+    "V",
+    "D",
+    "L"
+  ],
+  "matched_prefix": 5,
+  "has_heading_evidence": false,
+  "mode": "title_only",
+  "line_text": "THÔNG TIN V D LIU",
+  "line_bbox": {
+    "x0": 254.0,
+    "y0": 1371.0,
+    "x1": 972.0,
+    "y1": 1452.0
+  },
+  "y_line": 1361,
+  "input": "examples/sample_01.pdf",
+  "page": 0,
+  "dpi": 260
+}

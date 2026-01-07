@@ -1,0 +1,35 @@
+{
+  "heading": "2.",
+  "heading_num": 2,
+  "title": "ĐƠN VỊ LƯU TRỮ DỮ LIỆU",
+  "expected_initials": [
+    "D",
+    "V",
+    "L",
+    "T",
+    "D",
+    "L"
+  ],
+  "observed_initials": [
+    "D",
+    "V",
+    "L",
+    "T",
+    "D",
+    "L"
+  ],
+  "matched_prefix": 6,
+  "has_heading_evidence": true,
+  "mode": "same_line",
+  "line_text": "2. ĐON VI LƯU TR D LIU",
+  "line_bbox": {
+    "x0": 189.0,
+    "y0": 521.0,
+    "x1": 1088.0,
+    "y1": 595.0
+  },
+  "y_line": 511,
+  "input": "examples/sample_02.pdf",
+  "page": 0,
+  "dpi": 260
+}
